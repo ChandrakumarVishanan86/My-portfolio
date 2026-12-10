@@ -124,7 +124,7 @@ window.SITE = {
     whatsappLabel: "WHATSAPP",
     whatsapp: "+94 75-643-7515",
     whatsappLink: "https://wa.me/94756437515?s=p",
-    email: "you@example.com",       // form opens the visitor's mail app addressed to this
+    email: "chandrakumarvishanan0@gmail.com",       // form opens the visitor's mail app addressed to this
     namePlaceholder: "Your Name",
     emailPlaceholder: "your.email@example.com",
     messagePlaceholder: "Let's build a website or something cinematic together...",
