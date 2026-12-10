@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VISHANAN — Web developer & Graphic Designer</title>
+<meta name="description" content="Portfolio of a video editor and motion designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="embers" aria-hidden="true"></canvas>
+<div class="glow g1"></div><div class="glow g2"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo" id="logo"></a>
+  <nav id="navLinks"></nav>
+  <a class="btn-pill" id="navCta"></a>
+</header>
+
+<div id="smooth">
+<main id="top">
+  <section class="hero" id="hero">
+    <div class="hud"></div>
+    <div class="lightcone"></div>
+    <svg class="hudsvg" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,.16)" stroke-width="1.2"><path d="M360 70 L520 70 L600 150 L600 560 L520 640 L360 640"/><path d="M860 70 L1010 70 L1090 150 L1090 560 L1010 640 L860 640"/><path d="M0 500 L420 470 L760 380 L1000 150"/></g></svg>
+    <div class="hero-img">
+      <div class="halo"></div>
+      <div class="portrait" id="portrait"><svg class="sil" viewBox="0 0 400 500" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0604"/><stop offset="1" stop-color="#070202"/></linearGradient></defs><path fill="url(#sg)" d="M200 40c52 0 88 38 88 92 0 30-10 52-26 70 40 14 88 40 100 120v178H38V322c12-80 60-106 100-120-16-18-26-40-26-70 0-54 36-92 88-92z"/><rect x="128" y="120" width="150" height="26" rx="13" fill="#ffd27a"/></svg>
+      <img id="heroImg" alt="" onerror="this.remove()"><i class="visor" id="visor"></i><svg class="swoosh" viewBox="0 0 400 200" aria-hidden="true"><path class="sw1" d="M10 150 C120 120 240 120 390 40" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path class="sw2" d="M40 175 C150 150 260 140 380 95" fill="none" stroke="#ffd9a0" stroke-width="1.6" stroke-linecap="round"/></svg><i class="slash s1"></i><i class="slash s2"></i></div>
+      <div class="beam"></div>
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow" id="eyebrow"></p>
+      <h1 class="big" id="heroName"></h1>
+      <p class="roles" id="roles"></p>
+      <p class="tag" id="tagline"></p>
+      <div class="cta"><a class="btn glow-btn" id="cta1"></a><a class="btn ghost" id="cta2"></a><a class="btn cert-btn" id="cta3" href="#certs"><span class="ci">✦</span><span id="cta3t"></span></a></div>
+    </div>
+  <svg class="shards" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sh1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a3a"/><stop offset=".5" stop-color="#b01408"/><stop offset="1" stop-color="#ffb060"/></linearGradient><linearGradient id="sh2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe0b0"/><stop offset=".4" stop-color="#ff4a20"/><stop offset="1" stop-color="#7a0a04"/></linearGradient></defs><polygon points="380,300 560,170 820,230 700,300" fill="url(#sh1)"/><polygon points="620,300 800,140 960,300" fill="url(#sh2)" opacity=".9"/><polygon points="760,300 900,190 1010,300" fill="#ff3a1c" opacity=".85"/><polygon points="250,300 420,230 520,300" fill="#7a0a04" opacity=".8"/></svg>
+  </section>
+
+  <section class="stats wrap"><div class="glass stat-card" id="stats"></div></section>
+
+  <section class="wrap" id="projects">
+    <header class="sec-head" id="projHead"></header>
+    <div class="proj-grid" id="projGrid"></div>
+  </section>
+
+  <section class="wrap about" id="about">
+    <div class="about-copy">
+      <p class="eyebrow" id="aboutEyebrow"></p>
+      <h2 class="title" id="aboutTitle"></h2>
+      <div class="glass about-card">
+        <p id="aboutText"></p>
+        <h4 id="chipsTitle"></h4>
+        <div class="chips" id="chips"></div>
+      </div>
+    </div>
+    <div class="polaroid-wrap">
+      <svg class="string" viewBox="0 0 200 120" aria-hidden="true"><path d="M20 118 L100 8 L180 118" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4"/><circle cx="100" cy="8" r="5" fill="#ff3b2f"/></svg>
+      <figure class="polaroid" id="polaroid"><div class="ph"><img id="aboutImg" alt="" onerror="this.remove()"></div><figcaption id="polaCap"></figcaption><i class="redbar"></i></figure>
+    </div>
+  </section>
+
+  <section class="wrap" id="services"><header class="sec-head" id="svcHead"></header><div class="svc-list" id="svcList"></div></section>
+  <section class="wrap" id="skills"><header class="sec-head" id="skHead"></header><div class="skill-grid" id="skGrid"></div></section>
+  <section class="wrap" id="arsenal"><header class="sec-head" id="toolHead"></header><div class="tool-row" id="toolRow"></div></section>
+  <section class="wrap contact" id="contact">
+    <header class="sec-head" id="ctHead"></header>
+    <a class="glass wa" id="wa" target="_blank" rel="noopener"></a>
+    <form class="glass form" id="form"></form>
+  </section>
+</main>
+<footer class="foot" id="foot"></footer>
+</div>
+<div class="cert-modal" id="certModal" aria-hidden="true" role="dialog" aria-label="Certificates">
+  <div class="cert-bg" id="certBg"></div>
+  <button class="cert-x" id="certX" aria-label="Close">✕</button>
+  <div class="cert-inner">
+    <p class="eyebrow" id="certEyebrow"></p><h2 class="title" id="certTitle"></h2><i class="bar"></i>
+    <div class="cert-grid" id="certGrid"></div>
+  </div>
+  <div class="cert-zoom" id="certZoom"><div id="certZoomCard"></div></div>
+</div>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
