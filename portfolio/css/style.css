@@ -274,3 +274,7 @@ body{background:radial-gradient(1200px 800px at 50% 0,#1c1a22,#0d0c11 70%)}
 .cert-zoom.on #certZoomCard{transform:none}
 #certZoomCard .paper{font-size:1.9em}#certZoomCard .paper b{font-size:28px}#certZoomCard .paper small{font-size:11px}#certZoomCard .paper span{font-size:15px}
 @media(max-width:820px){.cert-grid{grid-template-columns:1fr 1fr}}
+
+/* CV button: outline style next to the red CTA */
+.cv-btn{background:transparent;box-shadow:none;border:1px solid rgba(255,255,255,.28);color:#fff}
+.cv-btn:hover{box-shadow:0 0 18px rgba(255,255,255,.25)}
