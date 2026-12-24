@@ -8,6 +8,7 @@ $('logo').innerHTML=`<b>/</b>${esc(S.brand)}<b>.</b>`;
 document.title=`${S.name} — ${S.roles.join(' & ')}`;
 $('navLinks').innerHTML=S.nav.map(n=>`<a href="${n[1]}">${esc(n[0])}</a>`).join('');
 $('navCta').textContent=S.navCta.label;$('navCta').href=S.navCta.href;
+$('navCv').textContent=S.navCv.label;$('navCv').href=S.navCv.href;
 $('eyebrow').textContent=S.eyebrow;$('heroName').textContent=S.name;
 $('roles').innerHTML=S.roles.map(esc).join('<i>/</i>');
 $('tagline').textContent=S.tagline;
