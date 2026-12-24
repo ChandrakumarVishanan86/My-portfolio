@@ -11,6 +11,7 @@ window.SITE = {
   visor: null, // photo already has the glowing visor baked in
   aboutImage: "assets/about.jpg",
   navCta: { label: "LET'S TALK", href: "#contact" },
+  navCv: { label: "VIEW CV", href: "assets/cv.pdf" },   // opens the CV PDF in a new tab
   hero: {
     primary: { label: "EXPLORE MY WORK", href: "#projects" },
     secondary: { label: "GET IN TOUCH", href: "#contact" }
